@@ -1,0 +1,31 @@
+{
+  "name": "@yos0602/js-defer",
+  "version": "1.0.0",
+  "description": "Provides functionality similar to Golang's `defer`, automatically executing registered functions when the scope is exited. Supports both synchronous and asynchronous operations, making it ideal for resource cleanup and error handling in modern JavaScript and TypeScript applications.",
+  "author": "YOS0602",
+  "license": "MIT",
+  "keywords": [
+    "defer",
+    "golang",
+    "javascript"
+  ],
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.37.0",
+    "@types/node": "^24.7.1",
+    "eslint": "^9.37.0",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "3.6.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.0"
+  },
+  "volta": {
+    "node": "24.9.0"
+  }
+}
