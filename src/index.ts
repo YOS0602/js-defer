@@ -10,7 +10,7 @@ export async function withDefer<T>(
      */
     defer: (fn: () => void | Promise<void>) => void
   ) => T | Promise<T>
-): Promise<void> {
+): Promise<T> {
   const cleanupFunctions: (() => Promise<void>)[] = [];
 
   const defer = (cleanupFn: () => void | Promise<void>) => {
@@ -24,7 +24,7 @@ export async function withDefer<T>(
   };
 
   try {
-    await fn(defer);
+    return await fn(defer);
   } finally {
     for (const cleanupFn of cleanupFunctions.reverse()) {
       await cleanupFn();
