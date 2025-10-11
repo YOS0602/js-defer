@@ -1,5 +1,15 @@
+/**
+ * A function that provides Golang-like `defer` functionality in JavaScript/TypeScript.
+ * It allows you to register cleanup functions that will be executed when the current scope ends.
+ */
 export async function withDefer<T>(
-  fn: (defer: (fn: () => void | Promise<void>) => void) => T | Promise<T>
+  fn: (
+    /**
+     * Registers a cleanup function to be executed when the scope ends.
+     * @param fn - The cleanup function to register. Can be synchronous or asynchronous.
+     */
+    defer: (fn: () => void | Promise<void>) => void
+  ) => T | Promise<T>
 ): Promise<void> {
   const cleanupFunctions: (() => Promise<void>)[] = [];
 
