@@ -2,6 +2,8 @@
 
 Golangの `defer` のような機能をJavaScript/TypeScriptで提供するライブラリです。スコープを抜けるタイミングで登録された関数を自動的に実行します。同期処理と非同期処理の両方をサポートしており、リソースのクリーンアップやエラー処理に最適です。
 
+[English](https://github.com/YOS0602/js-defer/blob/main/README.md) | [日本語](https://github.com/YOS0602/js-defer/blob/main/README_ja.md)
+
 ## 特徴
 
 - **自動クリーンアップ**: スコープ終了時に登録された関数を自動的に実行。

@@ -2,6 +2,8 @@
 
 A library that provides Golang-like `defer` functionality in JavaScript/TypeScript. It automatically executes registered functions when the scope is exited. Supports both synchronous and asynchronous operations, making it ideal for resource cleanup and error handling.
 
+[English](https://github.com/YOS0602/js-defer/blob/main/README.md) | [日本語](https://github.com/YOS0602/js-defer/blob/main/README_ja.md)
+
 ## Features
 
 - **Automatic Cleanup**: Automatically executes registered functions when the scope ends.
