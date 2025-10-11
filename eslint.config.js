@@ -19,6 +19,11 @@ export default defineConfig(
     },
   },
   {
-    ignores: ["eslint.config.js", "**/dist/", "node_modules/"],
+    ignores: [
+      "eslint.config.js",
+      "release.config.js",
+      "**/dist/",
+      "node_modules/",
+    ],
   }
 );

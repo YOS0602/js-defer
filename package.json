@@ -23,19 +23,22 @@
   },
   "types": "dist/index.d.ts",
   "scripts": {
-    "test": "vitest",
     "prebuild": "rm -rf dist",
     "build": "tsc -p tsconfig.build.json",
-    "lint": "eslint . --ext .ts",
     "format": "prettier --write ./src",
+    "lint": "eslint . --ext .ts",
+    "release": "semantic-release",
+    "test": "vitest",
     "type-check": "tsc --noEmit"
   },
   "devDependencies": {
     "@eslint/js": "^9.37.0",
+    "@semantic-release/changelog": "^6.0.3",
     "@types/node": "^24.7.1",
     "eslint": "^9.37.0",
     "eslint-config-prettier": "^10.1.8",
     "prettier": "3.6.2",
+    "semantic-release": "^24.2.9",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.46.0",
     "vitest": "^3.2.4"
