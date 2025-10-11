@@ -10,8 +10,21 @@
     "javascript"
   ],
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOS0602/js-defer.git"
+  },
+  "homepage": "https://github.com/YOS0602/js-defer#readme",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "types": "dist/index.d.ts",
   "scripts": {
     "test": "vitest",
+    "prebuild": "rm -rf dist",
     "build": "tsc -p tsconfig.json",
     "lint": "eslint . --ext .ts",
     "format": "prettier --write ."
